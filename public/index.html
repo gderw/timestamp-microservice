@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timestamp Microservice</title>
+<style>
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; max-width:800px; margin:40px auto; padding:0 16px; }
+header{margin-bottom:16px}
+input[type=text]{width:60%; padding:8px; font-size:16px}
+button{padding:8px 12px; font-size:16px}
+pre{background:#f6f6f6;padding:12px;border-radius:6px}
+</style>
+</head>
+<body>
+<header>
+<h1>Timestamp Microservice</h1>
+<p>Enter a date (e.g. <code>2015-12-25</code>) or a Unix timestamp (seconds or milliseconds). Leave blank for current time.</p>
+</header>
+
+
+<div>
+<input id="dateInput" type="text" placeholder="e.g. 2015-12-25 or 1451001600000" />
+<button id="go">Get Timestamp</button>
+<button id="current">Current Time</button>
+</div>
+
+
+<h3>Result</h3>
+<pre id="result">—</pre>
+
+
+<script src="/script.js"></script>
+</body>
+</html>
